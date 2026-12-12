@@ -1,5 +1,4 @@
 # Treppentrolle
 
-Datenschutz- und Support-Seite des iPhone-Spiels Treppentrolle: <https://salam.github.io/treppentrolle/>
-
-Ploush AG, Zürich
+The website of the game moved to <https://treppentrolle.gbanga.ch> (December 2026). The pages here only forward
+there, so links in older app builds keep working.
